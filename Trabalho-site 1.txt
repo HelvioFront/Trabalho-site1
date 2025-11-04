@@ -1,0 +1,472 @@
+index.html
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HelvioFront — Trabalho-site</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <picture>
+          <source srcset="images/logo.webp" type="image/webp">
+          <img src="images/logo.jpg" alt="Logo HelvioFront" width="140">
+        </picture>
+      </a>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>HelvioFront</h1>
+        <p>Trabalho-site — Promoção de ações sociais e voluntariado.</p>
+        <picture>
+          <source srcset="images/hero-index.webp" type="image/webp">
+          <img src="images/hero-index.jpg" alt="Voluntários em ação" />
+        </picture>
+      </div>
+    </section>
+
+    <section class="contato">
+      <div class="container">
+        <h2>Contato</h2>
+        <p>Email: <a href="mailto:contato@helviofront.org">contato@helviofront.org</a></p>
+        <p>Telefone: <a href="tel:+5511999999999">(11) 99999-9999</a></p>
+        <address>
+          Rua Exemplo, 123 — Centro<br>
+          Cidade — Estado — CEP 01001-000
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="ano"></span> HelvioFront — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
+
+projeto.html
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Projetos — HelvioFront</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">HelvioFront</a>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html" aria-current="page">Projetos</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <h1>Projetos Sociais</h1>
+      <p>Conheça nossas iniciativas de voluntariado e como você pode ajudar:</p>
+
+      <article class="projeto">
+        <h2>Alimentar Esperança</h2>
+        <picture>
+          <source srcset="images/projeto-1.webp" type="image/webp">
+          <img src="images/projeto-1.jpg" alt="Distribuição de cestas básicas">
+        </picture>
+        <p>Distribuição de cestas básicas para famílias em situação de vulnerabilidade.</p>
+      </article>
+
+      <article class="projeto">
+        <h2>Escola Comunitária</h2>
+        <picture>
+          <source srcset="images/projeto-2.webp" type="image/webp">
+          <img src="images/projeto-2.jpg" alt="Aulas comunitárias para crianças">
+        </picture>
+        <p>Oficinas educativas e reforço escolar por voluntários qualificados.</p>
+      </article>
+
+      <section class="doar">
+        <h2>Como doar</h2>
+        <p>Você pode doar dinheiro, alimentos, roupas e seu tempo como voluntário.</p>
+        <ul>
+          <li>Doações financeiras via PIX: <strong>pix@helviofront.org</strong></li>
+          <li>Doações físicas: traga na sede ou entre em contato para agendar coleta</li>
+          <li>Voluntariado: preencha o <a href="cadastro.html">formulário de cadastro</a></li>
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="ano-proj"></span> HelvioFront</p>
+    </div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
+
+cadastro.html
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cadastro de Voluntário — HelvioFront</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">HelvioFront</a>
+      <nav aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html" aria-current="page">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <h1>Cadastro de Voluntário</h1>
+      <form id="cadastroForm" action="#" method="post" novalidate>
+
+        <fieldset>
+          <legend>Dados pessoais</legend>
+
+          <label for="nome">Nome completo</label>
+          <input id="nome" name="nome" type="text" required minlength="3" maxlength="100" autocomplete="name">
+
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+
+          <label for="cpf">CPF</label>
+          <input id="cpf" name="cpf" type="text" inputmode="numeric" required pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" maxlength="14" placeholder="000.000.000-00">
+
+          <label for="telefone">Telefone</label>
+          <input id="telefone" name="telefone" type="tel" inputmode="tel" required pattern="\(\d{2}\)\s?\d{4,5}-\d{4}" maxlength="15" placeholder="(00) 90000-0000">
+
+          <label for="nascimento">Data de nascimento</label>
+          <input id="nascimento" name="nascimento" type="date" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Endereço</legend>
+
+          <label for="endereco">Endereço</label>
+          <input id="endereco" name="endereco" type="text" required autocomplete="street-address">
+
+          <label for="cep">CEP</label>
+          <input id="cep" name="cep" type="text" inputmode="numeric" required pattern="\d{5}-\d{3}" maxlength="9" placeholder="00000-000">
+
+          <label for="cidade">Cidade</label>
+          <input id="cidade" name="cidade" type="text" required>
+
+          <label for="estado">Estado</label>
+          <select id="estado" name="estado" required>
+            <option value="">Selecione</option>
+            <option value="SP">SP</option>
+            <option value="RJ">RJ</option>
+            <option value="MG">MG</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferências</legend>
+          <label>
+            <input type="checkbox" name="receber_news" value="sim"> Desejo receber notícias por e-mail
+          </label>
+
+          <label for="disponibilidade">Disponibilidade (semana)</label>
+          <select id="disponibilidade" name="disponibilidade" required>
+            <option value="">Selecione</option>
+            <option value="manha">Manhã</option>
+            <option value="tarde">Tarde</option>
+            <option value="noite">Noite</option>
+            <option value="fimdesemana">Finais de semana</option>
+          </select>
+        </fieldset>
+
+        <button type="submit">Enviar cadastro</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="ano-cad"></span> HelvioFront</p>
+    </div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
+
+css/style.css
+
+:root {
+  --max-width: 1100px;
+  --gap: 1rem;
+  --accent: #2b7a4b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.4;
+  margin: 0;
+  color: #222;
+  background-color: #fff;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+header {
+  background: #f7f7f7;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: var(--gap);
+}
+
+nav a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+.hero {
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.hero img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.projeto {
+  margin-top: 1.5rem;
+}
+
+.projeto img {
+  width: 100%;
+  border-radius: 6px;
+  margin-top: 0.5rem;
+}
+
+form {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 700px;
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-top: 0.5rem;
+}
+
+input,
+select,
+button,
+textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  font-size: 1rem;
+}
+
+button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+button:hover {
+  background: #25643d;
+}
+
+footer {
+  background: #f7f7f7;
+  padding: 1rem;
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+fieldset {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+legend {
+  padding: 0 0.5rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+@media (min-width: 700px) {
+  form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  fieldset {
+    grid-column: 1 / -1;
+  }
+
+  button {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+}
+
+js/scripts.js
+
+// scripts.js
+
+// Quando o documento estiver carregado
+document.addEventListener('DOMContentLoaded', function () {
+  // Atualiza o ano automaticamente no rodapé
+  const ano = new Date().getFullYear();
+  const elementos = [
+    document.getElementById('ano'),
+    document.getElementById('ano-proj'),
+    document.getElementById('ano-cad')
+  ];
+  elementos.forEach(e => { if (e) e.textContent = ano });
+
+  // Campos do formulário
+  const cpfEl = document.getElementById('cpf');
+  const telEl = document.getElementById('telefone');
+  const cepEl = document.getElementById('cep');
+
+  // Função auxiliar para manter o cursor no final
+  function setSelectionToEnd(el) {
+    try {
+      const len = el.value.length;
+      el.setSelectionRange(len, len);
+    } catch (e) {}
+  }
+
+  // Máscara CPF
+  if (cpfEl) {
+    cpfEl.addEventListener('input', function () {
+      let v = this.value.replace(/\D/g, '').slice(0, 11);
+      v = v.replace(/(\d{3})(\d)/, '$1.$2');
+      v = v.replace(/(\d{3})\.(\d{3})(\d)/, '$1.$2.$3');
+      v = v.replace(/(\d{3})\.(\d{3})\.(\d{3})(\d)/, '$1.$2.$3-$4');
+      this.value = v;
+      setSelectionToEnd(this);
+    });
+  }
+
+  // Máscara telefone
+  if (telEl) {
+    telEl.addEventListener('input', function () {
+      let v = this.value.replace(/\D/g, '').slice(0, 11);
+      if (v.length <= 10) {
+        v = v.replace(/(\d{2})(\d{4})(\d{0,4})/, '($1) $2-$3');
+      } else {
+        v = v.replace(/(\d{2})(\d{5})(\d{0,4})/, '($1) $2-$3');
+      }
+      this.value = v.replace(/-$/, '');
+    });
+  }
+
+  // Máscara CEP
+  if (cepEl) {
+    cepEl.addEventListener('input', function () {
+      let v = this.value.replace(/\D/g, '').slice(0, 8);
+      v = v.replace(/(\d{5})(\d{0,3})/, '$1-$2');
+      this.value = v;
+    });
+  }
+
+  // Validação do formulário
+  const form = document.getElementById('cadastroForm');
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      if (!form.checkValidity()) {
+        e.preventDefault();
+        form.reportValidity();
+        return;
+      }
+
+      const cpfLimpo = (cpfEl && cpfEl.value.replace(/\D/g, '')) || '';
+      if (cpfLimpo.length !== 11) {
+        e.preventDefault();
+        cpfEl.setCustomValidity('CPF inválido — deve conter 11 dígitos.');
+        cpfEl.reportValidity();
+        return;
+      } else if (cpfEl) {
+        cpfEl.setCustomValidity('');
+      }
+
+      e.preventDefault();
+      alert('Cadastro enviado com sucesso! (simulação)');
+    });
+  }
+});
